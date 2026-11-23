@@ -102,7 +102,7 @@ function Footer() {
               <span className="font-semibold">Loodgieter Nijmegen Spoed</span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-              Al meer dan 30 jaar uw betrouwbare loodgieter in de regio Arnhem-Nijmegen. 
+              Al meer dan 10 jaar uw betrouwbare loodgieter in de regio Arnhem-Nijmegen.
               24/7 spoedservice beschikbaar voor al uw loodgietersproblemen.
             </p>
             <div className="flex flex-col gap-2 text-sm">

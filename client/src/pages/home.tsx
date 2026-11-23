@@ -66,8 +66,8 @@ export default function HomePage() {
   return (
     <Layout>
       <SEO
-        title="Loodgieter Nijmegen Spoed | 24/7 Spoedservice | 30+ Jaar Ervaring"
-        description="Professionele loodgieter in Nijmegen en Arnhem. 24/7 spoedservice voor lekkages, CV-ketel reparatie en vervanging, en verstoppingen. 30+ jaar ervaring. Bel direct: 06-46352450."
+        title="Loodgieter Nijmegen Spoed | 24/7 Spoedservice | 10+ Jaar Ervaring"
+        description="Professionele loodgieter in Nijmegen en Arnhem. 24/7 spoedservice voor lekkages, CV-ketel reparatie en vervanging, en verstoppingen. 10+ jaar ervaring. Bel direct: 06-46352450."
         canonical="/"
         breadcrumbs={[
           { name: "Home", url: "/" }
@@ -105,7 +105,7 @@ export default function HomePage() {
               className="text-lg sm:text-xl text-white/85 max-w-2xl mb-10 leading-relaxed"
               data-testid="text-hero-subtitle"
             >
-              Al meer dan 30 jaar uw betrouwbare loodgieter in de regio Arnhem-Nijmegen. 
+              Al meer dan 10 jaar uw betrouwbare loodgieter in de regio Arnhem-Nijmegen.
               Spoedservice, lekkage reparatie, CV-ketel reparatie en vervanging, en ontstoppingen. 
               Vakkundig en snel geholpen.
             </p>
@@ -128,11 +128,11 @@ export default function HomePage() {
             <div className="flex items-center gap-8 mt-12 pt-8 border-t border-white/20 flex-wrap">
               <div className="flex items-center gap-2 text-white/80">
                 <Award className="w-5 h-5 text-white" />
-                <span className="text-sm font-medium">30+ Jaar Ervaring</span>
+                <span className="text-sm font-medium">10+ Jaar Ervaring</span>
               </div>
               <div className="flex items-center gap-2 text-white/80">
                 <Users className="w-5 h-5 text-white" />
-                <span className="text-sm font-medium">1000+ Klanten</span>
+                <span className="text-sm font-medium">100+ Klanten</span>
               </div>
             </div>
           </div>
@@ -146,7 +146,7 @@ export default function HomePage() {
               Betrouwbare Loodgieter in Nijmegen en Arnhem
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed" data-testid="text-about-description">
-              Loodgieter Nijmegen Spoed is al meer dan 30 jaar actief in de regio Arnhem-Nijmegen. 
+              Loodgieter Nijmegen Spoed is al meer dan 10 jaar actief in de regio Arnhem-Nijmegen.
               Wij zijn gespecialiseerd in het snel en vakkundig oplossen van loodgietersproblemen. 
               Of het nu gaat om een lekkende kraan, een kapotte CV-ketel of een verstopte afvoer: 
               onze ervaren monteurs staan dag en nacht voor u klaar. Wij garanderen transparante prijzen, 
@@ -239,7 +239,7 @@ export default function HomePage() {
                 <p className="text-sm text-muted-foreground">Beschikbaar</p>
               </Card>
               <Card className="p-6 text-center">
-                <p className="text-3xl font-bold text-primary mb-1">1000+</p>
+                <p className="text-3xl font-bold text-primary mb-1">100+</p>
                 <p className="text-sm text-muted-foreground">Tevreden Klanten</p>
               </Card>
               <Card className="p-6 text-center">
