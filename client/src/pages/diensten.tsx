@@ -114,7 +114,7 @@ export default function DienstenPage() {
     <Layout>
       <SEO
         title="Loodgietersdiensten Nijmegen & Arnhem | Lekkage, CV-ketel, Ontstopping"
-        description="Alle loodgietersdiensten in Nijmegen en Arnhem: lekkage reparatie, CV-ketel reparatie en vervanging, verstoppingen verhelpen, sanitair en 24/7 spoedservice. 10+ jaar ervaring. Bel: 06-46352450."
+        description="Alle loodgietersdiensten in Nijmegen en Arnhem: lekkage reparatie, CV-ketel reparatie en vervanging, verstoppingen verhelpen, sanitair en 24/7 spoedservice. 8+ jaar ervaring. Bel: 06-46352450."
         canonical="/diensten"
         breadcrumbs={[
           { name: "Home", url: "/" },

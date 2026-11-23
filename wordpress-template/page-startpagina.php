@@ -690,7 +690,7 @@ get_header();
         
         <h1>Expert Loodgieterservice in Nijmegen en Omgeving</h1>
         
-        <p class="lns-hero-subtitle">Met meer dan 10 jaar ervaring bieden wij snelle en betrouwbare oplossingen voor lekkages, verwarmingsproblemen en verstoppingen. Onze spoedservice staat dag en nacht voor u klaar met hoogwaardig vakwerk.</p>
+        <p class="lns-hero-subtitle">Met meer dan 8 jaar ervaring bieden wij snelle en betrouwbare oplossingen voor lekkages, verwarmingsproblemen en verstoppingen. Onze spoedservice staat dag en nacht voor u klaar met hoogwaardig vakwerk.</p>
         
         <div class="lns-hero-buttons">
           <a href="tel:+31646352450" class="lns-btn lns-btn-lg">
@@ -719,7 +719,7 @@ get_header();
               <circle cx="12" cy="8" r="7"/>
               <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
             </svg>
-            <span>10+ Jaar Ervaring</span>
+            <span>8+ Jaar Ervaring</span>
           </div>
           <div class="lns-trust-badge">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -740,7 +740,7 @@ get_header();
     <div class="lns-container">
       <div class="lns-section-center">
         <h2 class="lns-section-title">Snelle en Betrouwbare Loodgietersservice in Nijmegen</h2>
-        <p class="lns-section-text">Loodgieter Nijmegen Spoed staat voor snelle, deskundige service met meer dan 10 jaar ervaring. Wij streven ernaar om elk loodgietersprobleem vakkundig en efficiënt op te lossen, zodat u snel weer zorgeloos kunt genieten van uw woning.</p>
+        <p class="lns-section-text">Loodgieter Nijmegen Spoed staat voor snelle, deskundige service met meer dan 8 jaar ervaring. Wij streven ernaar om elk loodgietersprobleem vakkundig en efficiënt op te lossen, zodat u snel weer zorgeloos kunt genieten van uw woning.</p>
       </div>
     </div>
   </section>
@@ -749,7 +749,7 @@ get_header();
   <section class="lns-services" id="diensten">
     <div class="lns-container">
       <div class="lns-section-header">
-        <h2 class="lns-section-title">Loodgieter Nijmegen Spoed met meer dan 10 jaar ervaring</h2>
+        <h2 class="lns-section-title">Loodgieter Nijmegen Spoed met meer dan 8 jaar ervaring</h2>
         <p>Wij bieden snelle en betrouwbare loodgietersdiensten, van lekkage herstel tot cv-ketel reparatie en ontstoppingen.</p>
       </div>
       
@@ -805,7 +805,7 @@ get_header();
     <div class="lns-container">
       <div class="lns-section-header">
         <h2 class="lns-section-title">Betrouwbare Loodgietersdienst in Nijmegen</h2>
-        <p>Met meer dan 10 jaar ervaring bieden wij snelle en vakkundige oplossingen voor lekkages, cv-werk en verstoppingen in Nijmegen en omgeving.</p>
+        <p>Met meer dan 8 jaar ervaring bieden wij snelle en vakkundige oplossingen voor lekkages, cv-werk en verstoppingen in Nijmegen en omgeving.</p>
       </div>
       
       <div class="lns-features-grid">
@@ -940,7 +940,7 @@ get_header();
           <span style="font-weight: 600;">Loodgieter Nijmegen Spoed</span>
         </div>
         
-        <p class="lns-footer-text">10+ jaar ervaring in Nijmegen en omgeving</p>
+        <p class="lns-footer-text">8+ jaar ervaring in Nijmegen en omgeving</p>
         
         <p class="lns-footer-text">24/7 Beschikbaar</p>
       </div>
