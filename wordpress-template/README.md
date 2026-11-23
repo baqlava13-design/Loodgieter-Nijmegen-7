@@ -40,7 +40,7 @@ Edit the CSS variables at the top of `page-startpagina.php`:
 ```
 
 ### Changing Phone Number
-Search for `024-1234567` in the file and replace with your actual phone number.
+The call buttons use `06-46352450` (`tel:+31646352450`).
 
 ### Changing Email
 Search for `info@loodgieternijmegen.net` and replace with your actual email.

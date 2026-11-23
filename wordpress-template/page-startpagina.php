@@ -662,7 +662,7 @@ get_header();
           <a href="#contact">Contact</a>
         </nav>
         
-        <a href="tel:024-1234567" class="lns-btn">
+        <a href="tel:+31646352450" class="lns-btn">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
           </svg>
@@ -693,7 +693,7 @@ get_header();
         <p class="lns-hero-subtitle">Met 30 jaar ervaring bieden wij snelle en betrouwbare oplossingen voor lekkages, verwarmingsproblemen en verstoppingen. Onze spoedservice staat dag en nacht voor u klaar met hoogwaardig vakwerk.</p>
         
         <div class="lns-hero-buttons">
-          <a href="tel:024-1234567" class="lns-btn lns-btn-lg">
+          <a href="tel:+31646352450" class="lns-btn lns-btn-lg">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
             </svg>
@@ -892,7 +892,7 @@ get_header();
               </div>
               <div>
                 <p class="lns-contact-item-label">Bel ons direct</p>
-                <p class="lns-contact-item-value">024-123 4567</p>
+                <p class="lns-contact-item-value">06-46352450</p>
               </div>
             </div>
             
