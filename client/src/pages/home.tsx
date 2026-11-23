@@ -231,7 +231,7 @@ export default function HomePage() {
             
             <div className="grid grid-cols-2 gap-4">
               <Card className="p-6 text-center">
-                <p className="text-3xl font-bold text-primary mb-1">30+</p>
+                <p className="text-3xl font-bold text-primary mb-1">8+</p>
                 <p className="text-sm text-muted-foreground">Jaar Ervaring</p>
               </Card>
               <Card className="p-6 text-center">
