@@ -10,67 +10,88 @@ import {
   Clock, 
   Phone,
   ChevronRight,
-  Shield,
-  Award,
-  Users,
-  CheckCircle,
-  MapPin,
-  Star
+  CheckCircle
 } from "lucide-react";
 import heroImage from "@/assets/images/hero-plumber.webp";
 import heroDienstenImage from "@/assets/images/hero-diensten.webp";
-import heroMapImage from "@/assets/images/hero-map-arnhem.webp";
 
 const SERVICES = [
   {
     icon: Droplet,
     title: "Lekkage Reparatie",
-    description: "Reparatie en vervanging van lekkende leidingen, kranen en waterleidingen in Nijmegen en Arnhem.",
-    slug: "lekkage-reparatie"
+    description: "Waterlekkages kunnen leiden tot waterschade en hoge kosten wanneer ze niet direct worden aangepakt. Onze loodgieters identificeren en repareren lekkages snel, zodat verdere schade wordt voorkomen."
   },
   {
     icon: Thermometer,
-    title: "CV-ketel Reparatie & Vervanging",
-    description: "Reparatie en vervanging van cv-ketels en onderdelen. Ketel renovatie en nieuwe installatie.",
-    slug: "cv-ketel-reparatie"
+    title: "CV-ketel Onderhoud en Reparatie",
+    description: "Een defecte cv-ketel in koude periodes is een noodgeval. Onze specialisten zorgen voor snelle reparatie of onderhoud, zodat uw verwarming weer optimaal functioneert."
   },
   {
     icon: Wrench,
-    title: "Verstoppingen Verhelpen",
-    description: "Ontstopping van afvoeren, toiletten, gootstenen en rioleringen op elke plek in en om het huis.",
-    slug: "verstoppingen-verhelpen"
+    title: "Riool Ontstoppen",
+    description: "Verstoppingen veroorzaken overlast en kunnen serieuze hygiëneproblemen geven. Wij ontstoppen uw riool snel en efficiënt met professionele apparatuur."
   },
   {
-    icon: Clock,
-    title: "24/7 Spoedservice",
-    description: "Direct een loodgieter nodig? Wij zijn dag en nacht bereikbaar voor spoedreparaties in de regio Arnhem-Nijmegen.",
-    slug: "spoedservice"
+    icon: Droplet,
+    title: "Sanitair Installatie en Reparatie",
+    description: "Of het nu gaat om het installeren van nieuw sanitair of het herstellen van een defect: onze vakbekwame loodgieters staan voor u klaar."
+  },
+  {
+    icon: Wrench,
+    title: "Reparatie van Waterleidingen",
+    description: "Beschadigde of gesprongen leidingen behandelen wij met spoed om wateroverlast te minimaliseren."
   }
 ];
 
-const SERVICE_AREAS = [
-  "Nijmegen", "Arnhem", "Elst", "Bemmel", "Wijchen", 
-  "Druten", "Beuningen", "Malden", "Groesbeek", "Lent",
-  "Huissen", "Duiven", "Westervoort", "Velp", "Oosterbeek"
+const TRUST_POINTS = [
+  "24/7 bereikbaar, ook ’s nachts, in het weekend en op feestdagen",
+  "Snel ter plekke bij spoedeisende situaties",
+  "Deskundige vakmensen met ervaring in uiteenlopende klussen",
+  "Eerlijke en duidelijke tarieven zonder verrassingen"
 ];
 
-const TRUST_POINTS = [
-  "Transparante prijzen, geen verrassingen",
-  "Binnen 30 minuten ter plaatse bij spoed",
-  "Gratis telefonisch advies",
-  "Garantie op uitgevoerd werk",
-  "Schoon en netjes werken"
+const FAQ_ITEMS = [
+  {
+    question: "Wat kost een loodgieter met spoed?",
+    answer: "De kosten hangen af van de aard van het probleem en het moment van hulp. Spoedtarieven na kantooruren en in het weekend kunnen hoger zijn. Vraag altijd een prijsopgave aan voordat het werk start."
+  },
+  {
+    question: "Hoe kan ik een loodgieter met spoed bereiken in Nijmegen?",
+    answer: "U kunt ons 24/7 telefonisch bereiken via 06-46352450. Wij zorgen voor een snelle afspraak en spoedhulp."
+  },
+  {
+    question: "Waar kan ik een loodgieter in Nijmegen vinden?",
+    answer: "Onze loodgietersdienst is gevestigd in Nijmegen en actief in alle omliggende wijken en gemeenten. Wij staan klaar voor snelle lokale service."
+  },
+  {
+    question: "Hoeveel kost een loodgieter in het weekend?",
+    answer: "Weekendwerk valt vaak onder spoedtarieven met een toeslag. Dit is afhankelijk van de klus en de duur. Voor een exacte prijs kunt u contact opnemen."
+  }
 ];
 
 export default function HomePage() {
   return (
     <Layout>
       <SEO
-        title="Loodgieter Nijmegen Spoed | 24/7 Spoedservice | 8+ Jaar Ervaring"
-        description="Professionele loodgieter in Nijmegen en Arnhem. 24/7 spoedservice voor lekkages, CV-ketel reparatie en vervanging, en verstoppingen. 8+ jaar ervaring. Bel direct: 06-46352450."
+        title="Spoed Loodgieter Nijmegen | 24/7 Expert Hulp"
+        description="Spoed loodgieter nodig in Nijmegen? Wij staan 24/7 klaar voor lekkages, cv-ketelproblemen, verstoppingen en andere spoedklussen. Bel direct."
         canonical="/"
         breadcrumbs={[
           { name: "Home", url: "/" }
+        ]}
+        schemaMarkup={[
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": FAQ_ITEMS.map((item) => ({
+              "@type": "Question",
+              "name": item.question,
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": item.answer
+              }
+            }))
+          }
         ]}
       />
 
@@ -98,16 +119,14 @@ export default function HomePage() {
               className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight mb-6 text-white drop-shadow-lg"
               data-testid="text-hero-title"
             >
-              Loodgieter Nijmegen &amp; Arnhem - Snel ter Plaatse
+              Spoed Loodgieter Nijmegen - 24/7 Expert Hulp
             </h1>
             
             <p 
               className="text-lg sm:text-xl text-white/85 max-w-2xl mb-10 leading-relaxed"
               data-testid="text-hero-subtitle"
             >
-              Al meer dan 8 jaar uw betrouwbare loodgieter in de regio Arnhem-Nijmegen.
-              Spoedservice, lekkage reparatie, CV-ketel reparatie en vervanging, en ontstoppingen. 
-              Vakkundig en snel geholpen.
+              Wanneer u te maken krijgt met een urgent loodgietersprobleem in Nijmegen, is het belangrijk om snel, betrouwbaar en professioneel geholpen te worden. Wij staan 24/7 klaar om uw spoedklus met precisie en vakmanschap uit te voeren.
             </p>
             
             <div className="flex flex-col sm:flex-row items-start gap-4">
@@ -127,12 +146,12 @@ export default function HomePage() {
             
             <div className="flex items-center gap-8 mt-12 pt-8 border-t border-white/20 flex-wrap">
               <div className="flex items-center gap-2 text-white/80">
-                <Award className="w-5 h-5 text-white" />
-                <span className="text-sm font-medium">8+ Jaar Ervaring</span>
+                <Clock className="w-5 h-5 text-white" />
+                <span className="text-sm font-medium">24/7 Spoedhulp</span>
               </div>
               <div className="flex items-center gap-2 text-white/80">
-                <Users className="w-5 h-5 text-white" />
-                <span className="text-sm font-medium">100+ Klanten</span>
+                <CheckCircle className="w-5 h-5 text-white" />
+                <span className="text-sm font-medium">Snel ter plaatse</span>
               </div>
             </div>
           </div>
@@ -143,14 +162,10 @@ export default function HomePage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-3xl sm:text-4xl font-bold mb-6" data-testid="text-about-title">
-              Betrouwbare Loodgieter in Nijmegen en Arnhem
+              Betrouwbare Service in Nijmegen en Omgeving
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed" data-testid="text-about-description">
-              Loodgieter Nijmegen Spoed is al meer dan 8 jaar actief in de regio Arnhem-Nijmegen.
-              Wij zijn gespecialiseerd in het snel en vakkundig oplossen van loodgietersproblemen. 
-              Of het nu gaat om een lekkende kraan, een kapotte CV-ketel of een verstopte afvoer: 
-              onze ervaren monteurs staan dag en nacht voor u klaar. Wij garanderen transparante prijzen, 
-              schoon werk en een snelle reactietijd.
+              Onze loodgietersdienst is lokaal verankerd in Nijmegen en omgeving. Of u nu in het centrum woont of in omliggende wijken, wij zijn er snel bij. Wij combineren lokale kennis met landelijke servicekwaliteit.
             </p>
           </div>
         </div>
@@ -174,13 +189,13 @@ export default function HomePage() {
               Onze Loodgietersdiensten in Arnhem-Nijmegen
             </h2>
             <p className="text-lg text-white/80 max-w-2xl mx-auto">
-              Van spoedklussen tot reparaties en vervangingen: wij bieden een compleet pakket loodgietersdiensten voor particulieren en bedrijven.
+              Wij bieden een breed scala aan spoedloodgietersdiensten, zodat u altijd op ons kunt rekenen.
             </p>
           </div>
           
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {SERVICES.map((service, index) => (
-              <Link href="/diensten" key={index}>
+                <Link href="/diensten" key={index} className="h-full">
                 <Card 
                   className="p-6 text-center hover-elevate transition-all duration-300 h-full cursor-pointer bg-white/10 backdrop-blur-sm border-white/20"
                   data-testid={`card-service-${index}`}
@@ -210,14 +225,32 @@ export default function HomePage() {
 
       <section className="py-20 sm:py-28 bg-gradient-to-b from-card to-background">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl mx-auto text-center">
+            <h2 className="text-3xl sm:text-4xl font-bold mb-6">
+              Wat Kost een Spoed Loodgieter in Nijmegen?
+            </h2>
+            <p className="text-lg text-muted-foreground leading-relaxed">
+              De kosten voor een spoedloodgieter in Nijmegen kunnen variëren afhankelijk van de aard van het probleem en het tijdstip van de oproep. Spoeddiensten buiten reguliere werktijden of in het weekend kunnen een toeslag bevatten. Neem contact met ons op voor een indicatie van onze tarieven en een heldere prijsopgave.
+            </p>
+            <Link href="/contact" className="inline-flex mt-8">
+              <Button variant="outline" className="gap-2">
+                Vraag een prijsopgave aan
+                <ChevronRight className="w-4 h-4" />
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 sm:py-28">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
             <div>
               <h2 className="text-3xl sm:text-4xl font-bold mb-6">
-                Waarom Kiezen voor Loodgieter Nijmegen Spoed?
+                Waarom Kiezen voor Onze Spoed Loodgieter?
               </h2>
               <p className="text-muted-foreground mb-8 leading-relaxed">
-                Wij onderscheiden ons door onze snelle reactietijd, transparante werkwijze en jarenlange ervaring. 
-                Onze klanten in Nijmegen, Arnhem en omgeving vertrouwen op onze vakkennis en betrouwbaarheid.
+                Heeft u met spoed een loodgieter in Nijmegen nodig? Wij helpen u dag en nacht met deskundig advies en snelle service.
               </p>
               <ul className="space-y-4">
                 {TRUST_POINTS.map((point, index) => (
@@ -228,119 +261,46 @@ export default function HomePage() {
                 ))}
               </ul>
             </div>
-            
-            <div className="grid grid-cols-2 gap-4">
-              <Card className="p-6 text-center">
-                <p className="text-3xl font-bold text-primary mb-1">8+</p>
-                <p className="text-sm text-muted-foreground">Jaar Ervaring</p>
-              </Card>
-              <Card className="p-6 text-center">
-                <p className="text-3xl font-bold text-primary mb-1">24/7</p>
-                <p className="text-sm text-muted-foreground">Beschikbaar</p>
-              </Card>
-              <Card className="p-6 text-center">
-                <p className="text-3xl font-bold text-primary mb-1">100+</p>
-                <p className="text-sm text-muted-foreground">Tevreden Klanten</p>
-              </Card>
-              <Card className="p-6 text-center">
-                <p className="text-3xl font-bold text-primary mb-1">30 min</p>
-                <p className="text-sm text-muted-foreground">Reactietijd Spoed</p>
-              </Card>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="relative py-20 sm:py-28">
-        <img
-          src={heroMapImage}
-          alt="Werkgebied loodgieter Nijmegen - serviceregio kaart Arnhem, Nijmegen, Elst, Wijchen, Bemmel en omliggende plaatsen in Gelderland"
-          className="absolute inset-0 w-full h-full object-cover"
-          loading="lazy"
-          decoding="async"
-          width={1408}
-          height={768}
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/65 to-black/75" />
-
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-white drop-shadow-lg">
-              Ons Werkgebied: Regio Arnhem-Nijmegen
-            </h2>
-            <p className="text-lg text-white/80 max-w-2xl mx-auto">
-              Wij bedienen de gehele regio Arnhem-Nijmegen en omliggende gemeenten in Gelderland. 
-              Snelle service, ook in uw plaats.
-            </p>
-          </div>
-          
-          <div className="max-w-4xl mx-auto">
-            <div className="flex flex-wrap items-center justify-center gap-3">
-              {SERVICE_AREAS.map((area) => (
-                <span 
-                  key={area}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-md text-sm font-medium text-white"
-                  data-testid={`badge-service-area-${area.toLowerCase()}`}
-                >
-                  <MapPin className="w-3.5 h-3.5 text-white" />
-                  {area}
-                </span>
-              ))}
-            </div>
-            
-            <p className="text-center text-sm text-white/70 mt-6">
-              Uw plaats niet gevonden? <Link href="/contact" className="text-white hover:underline font-medium">Neem contact op</Link> - 
-              wij helpen u graag als wij in uw regio werkzaam zijn.
-            </p>
+            <Card className="p-8 sm:p-10 bg-primary/5">
+              <h3 className="text-2xl font-semibold mb-4">Actief in Nijmegen en omgeving</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Of u nu in het centrum woont of in een van de omliggende wijken, onze loodgieters staan klaar om u snel te helpen. We combineren lokale kennis met landelijke servicekwaliteit.
+              </p>
+              <Link href="/diensten" className="inline-flex mt-6">
+                <Button className="gap-2">
+                  Bekijk onze loodgietersdiensten
+                  <ChevronRight className="w-4 h-4" />
+                </Button>
+              </Link>
+            </Card>
           </div>
         </div>
       </section>
 
       <section className="py-20 sm:py-28 bg-card">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-              Wat Onze Klanten Zeggen
-            </h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Lees de ervaringen van klanten in Nijmegen en Arnhem over onze loodgietersdiensten.
+          <div className="max-w-3xl mx-auto">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl sm:text-4xl font-bold mb-4">
+                Veelgestelde Vragen over Spoed Loodgieters
+              </h2>
+              <p className="text-lg text-muted-foreground">
+                Antwoorden op vragen over spoedhulp en loodgieterskosten in Nijmegen.
+              </p>
+            </div>
+            <div className="space-y-4">
+              {FAQ_ITEMS.map((item) => (
+                <details key={item.question} className="group rounded-lg border border-border bg-background p-5">
+                  <summary className="cursor-pointer font-semibold marker:text-primary">
+                    {item.question}
+                  </summary>
+                  <p className="mt-3 leading-relaxed text-muted-foreground">{item.answer}</p>
+                </details>
+              ))}
+            </div>
+            <p className="mt-8 text-center text-sm text-muted-foreground">
+              Meer weten? Bekijk onze <Link href="/diensten" className="text-primary underline underline-offset-4">diensten</Link> of <Link href="/contact" className="text-primary underline underline-offset-4">neem contact op</Link>.
             </p>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {[
-              {
-                name: "Jan de Vries",
-                location: "Nijmegen",
-                text: "Binnen een half uur was de loodgieter er. De lekkage was snel verholpen en alles netjes achtergelaten. Zeer tevreden!",
-                rating: 5
-              },
-              {
-                name: "Maria Jansen",
-                location: "Arnhem",
-                text: "Uitstekende service voor de reparatie van onze CV-ketel. Duidelijke uitleg over wat er gedaan is en een eerlijke prijs.",
-                rating: 5
-              },
-              {
-                name: "Peter Bakker",
-                location: "Wijchen",
-                text: "Op zondagavond een verstopt riool. Binnen 45 minuten was het probleem opgelost. Vakkundige en vriendelijke monteur.",
-                rating: 5
-              }
-            ].map((review, index) => (
-              <Card key={index} className="p-6" data-testid={`card-review-${index}`}>
-                <div className="flex gap-0.5 mb-3">
-                  {Array.from({ length: review.rating }).map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-primary text-primary" />
-                  ))}
-                </div>
-                <p className="text-sm text-muted-foreground leading-relaxed mb-4">"{review.text}"</p>
-                <div>
-                  <p className="text-sm font-semibold">{review.name}</p>
-                  <p className="text-xs text-muted-foreground">{review.location}</p>
-                </div>
-              </Card>
-            ))}
           </div>
         </div>
       </section>
@@ -349,11 +309,10 @@ export default function HomePage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-2xl sm:text-3xl font-bold mb-4">
-              Loodgietersprobleem? Bel Nu voor Directe Hulp
+              Direct een Spoed Loodgieter in Nijmegen Nodig?
             </h2>
             <p className="text-muted-foreground mb-8">
-              Onze vakmensen staan 24/7 klaar om u te helpen in Nijmegen, Arnhem en omgeving. 
-              Bel direct of vraag online een offerte aan.
+              Heeft u direct een spoedloodgieter nodig in Nijmegen? Bel ons. Wij adviseren u snel en bespreken met u welke hulp nodig is.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a href="tel:+31646352450" data-testid="button-cta-call">
