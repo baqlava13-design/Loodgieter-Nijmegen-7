@@ -73,8 +73,8 @@ export default function HomePage() {
   return (
     <Layout>
       <SEO
-        title="Spoed Loodgieter Nijmegen | 24/7 Expert Hulp"
-        description="Spoed loodgieter nodig in Nijmegen? Wij staan 24/7 klaar voor lekkages, cv-ketelproblemen, verstoppingen en andere spoedklussen. Bel direct."
+        title="Loodgieter Nijmegen | 24/7 Spoedservice"
+        description="Loodgieter in Nijmegen nodig? 24/7 spoedhulp bij lekkage, cv-ketelstoringen, verstoppingen en waterleidingen. Bel 06-46352450."
         canonical="/"
         breadcrumbs={[
           { name: "Home", url: "/" }
@@ -119,14 +119,14 @@ export default function HomePage() {
               className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight mb-6 text-white drop-shadow-lg"
               data-testid="text-hero-title"
             >
-              Spoed Loodgieter Nijmegen - 24/7 Expert Hulp
+              Loodgieter Nijmegen nodig? 24/7 spoedhulp
             </h1>
             
             <p 
               className="text-lg sm:text-xl text-white/85 max-w-2xl mb-10 leading-relaxed"
               data-testid="text-hero-subtitle"
             >
-              Wanneer u te maken krijgt met een urgent loodgietersprobleem in Nijmegen, is het belangrijk om snel, betrouwbaar en professioneel geholpen te worden. Wij staan 24/7 klaar om uw spoedklus met precisie en vakmanschap uit te voeren.
+              Zoekt u een loodgieter in Nijmegen voor spoed? Ons loodgietersbedrijf in Nijmegen staat 24/7 klaar bij lekkages, cv-ketelstoringen, verstoppingen en kapotte waterleidingen. Bel 06-46352450 voor directe hulp.
             </p>
             
             <div className="flex flex-col sm:flex-row items-start gap-4">
@@ -165,7 +165,7 @@ export default function HomePage() {
               Betrouwbare Service in Nijmegen en Omgeving
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed" data-testid="text-about-description">
-              Onze loodgietersdienst is lokaal verankerd in Nijmegen en omgeving. Of u nu in het centrum woont of in omliggende wijken, wij zijn er snel bij. Wij combineren lokale kennis met landelijke servicekwaliteit.
+              Ons loodgietersbedrijf is actief in Nijmegen, Wijchen, Arnhem en omliggende plaatsen. Of u nu in het centrum woont of in een omliggende wijk, u kunt ons 24/7 bellen voor hulp bij een loodgietersprobleem.
             </p>
           </div>
         </div>
@@ -186,10 +186,10 @@ export default function HomePage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-white drop-shadow-lg">
-              Onze Loodgietersdiensten in Arnhem-Nijmegen
+              Loodgietersdiensten in Nijmegen
             </h2>
             <p className="text-lg text-white/80 max-w-2xl mx-auto">
-              Wij bieden een breed scala aan spoedloodgietersdiensten, zodat u altijd op ons kunt rekenen.
+              Van lekkage en cv-ketelstoringen tot rioolverstoppingen en waterleidingen: onze spoedloodgieter helpt in Nijmegen en omgeving.
             </p>
           </div>
           
