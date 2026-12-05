@@ -20,8 +20,8 @@ import bgToolsPattern from "@/assets/images/bg-tools-pattern.webp";
 const DETAILED_SERVICES = [
   {
     icon: Droplet,
-    title: "Lekkage Reparatie en Vervanging in Nijmegen en Arnhem",
-    shortTitle: "Lekkage Reparatie",
+    title: "Lekkage reparatie in Nijmegen",
+    shortTitle: "Lekkage reparatie",
     description: "Een lekkage kan grote schade veroorzaken aan uw woning als deze niet snel wordt verholpen. Onze ervaren loodgieters in Nijmegen en Arnhem repareren en vervangen alle soorten lekkende leidingen en kranen.",
     details: [
       "Lekkende kranen en leidingen repareren",
@@ -35,8 +35,8 @@ const DETAILED_SERVICES = [
   },
   {
     icon: Thermometer,
-    title: "CV-ketel Reparatie en Vervanging",
-    shortTitle: "CV-ketel Reparatie",
+    title: "CV-ketel reparatie en vervanging",
+    shortTitle: "CV-ketel reparatie",
     description: "Onze loodgieters in de regio Arnhem-Nijmegen verzorgen reparaties aan uw cv-ketel, vervangen onderdelen en plaatsen nieuwe ketels. Wij werken aan alle merken cv-ketels.",
     details: [
       "Cv-ketel onderdelen vervangen",
@@ -50,8 +50,8 @@ const DETAILED_SERVICES = [
   },
   {
     icon: Wrench,
-    title: "Verstoppingen Verhelpen",
-    shortTitle: "Ontstopping",
+    title: "Riool ontstoppen en afvoer verstoppingen",
+    shortTitle: "Riool ontstoppen",
     description: "Een verstopte afvoer of riool is hinderlijk en kan tot grotere problemen leiden. Onze loodgieters in Nijmegen en Arnhem verhelpen verstoppingen op elke plek in en om het huis.",
     details: [
       "Afvoer en gootsteen ontstoppen",
@@ -65,8 +65,8 @@ const DETAILED_SERVICES = [
   },
   {
     icon: Clock,
-    title: "24/7 Spoed Loodgieter Nijmegen",
-    shortTitle: "Spoedservice",
+    title: "24/7 spoedloodgieter in Nijmegen",
+    shortTitle: "24/7 spoedloodgieter",
     description: "Bij een loodgietersnoodgeval kunt u ons dag en nacht bereiken. Onze spoed loodgieters zijn binnen 30 minuten ter plaatse in Nijmegen, Arnhem en omliggende plaatsen.",
     details: [
       "Dag en nacht bereikbaar, 7 dagen per week",
@@ -79,8 +79,8 @@ const DETAILED_SERVICES = [
   },
   {
     icon: ShowerHead,
-    title: "Sanitair Reparatie en Vervanging",
-    shortTitle: "Sanitair",
+    title: "Sanitair reparatie en vervanging",
+    shortTitle: "Sanitair reparatie",
     description: "Onze loodgieters verzorgen reparaties en vervanging van sanitair voor woningen en bedrijfspanden in de regio Arnhem-Nijmegen. Van toilet tot keuken en douche.",
     details: [
       "Toilet reparatie en vervanging",
@@ -113,8 +113,8 @@ export default function DienstenPage() {
   return (
     <Layout>
       <SEO
-        title="Loodgietersdiensten Nijmegen & Arnhem | Lekkage, CV-ketel, Ontstopping"
-        description="Alle loodgietersdiensten in Nijmegen en Arnhem: lekkage reparatie, CV-ketel reparatie en vervanging, verstoppingen verhelpen, sanitair en 24/7 spoedservice. 8+ jaar ervaring. Bel: 06-46352450."
+        title="Loodgietersdiensten Nijmegen | Lekkage, cv-ketel en riool"
+        description="Bekijk loodgietersdiensten in Nijmegen en Arnhem: lekkage, cv-ketelreparatie, riool ontstoppen, sanitair en 24/7 spoedhulp. Bel 06-46352450."
         canonical="/diensten"
         breadcrumbs={[
           { name: "Home", url: "/" },
@@ -126,7 +126,7 @@ export default function DienstenPage() {
       <section className="relative min-h-[50vh] flex items-center">
         <img
           src={heroImage}
-          alt="Alle loodgietersdiensten Nijmegen - professionele loodgieter voert reparatie uit aan waterleiding in Arnhem-Nijmegen regio"
+          alt="Loodgieter repareert leidingwerk onder een wastafel."
           className="absolute inset-0 w-full h-full object-cover"
           {...{ fetchpriority: "high" } as any}
           decoding="async"
@@ -218,7 +218,7 @@ export default function DienstenPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold mb-6 text-center">
-              Veelgestelde Vragen over Loodgietersdiensten
+              Veelgestelde vragen over loodgieters in Nijmegen
             </h2>
             
             <div className="space-y-4">
@@ -254,7 +254,7 @@ export default function DienstenPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-2xl sm:text-3xl font-bold mb-4">
-              Hulp Nodig van een Vakkundige Loodgieter?
+              Loodgieter in Nijmegen nodig? Neem direct contact op
             </h2>
             <p className="text-muted-foreground mb-8">
               Bel ons direct of vraag online een offerte aan. Onze loodgieters staan 24/7 klaar 

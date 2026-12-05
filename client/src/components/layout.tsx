@@ -118,7 +118,7 @@ function Footer() {
           </div>
           
           <div>
-            <h3 className="font-semibold mb-4">Onze Diensten</h3>
+            <h3 className="font-semibold mb-4">Loodgietersdiensten in Nijmegen</h3>
             <ul className="space-y-2 text-sm">
               <li>
                 <Link href="/diensten" className="text-muted-foreground hover:opacity-70" data-testid="link-footer-lekkage">
@@ -154,7 +154,7 @@ function Footer() {
           </div>
           
           <div>
-            <h3 className="font-semibold mb-4">Werkgebied</h3>
+            <h3 className="font-semibold mb-4">Werkgebied Nijmegen en Arnhem</h3>
             <div className="flex items-start gap-2 mb-3">
               <MapPin className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
               <p className="text-sm text-muted-foreground">Regio Arnhem-Nijmegen, Gelderland</p>

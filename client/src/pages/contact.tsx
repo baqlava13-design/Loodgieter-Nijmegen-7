@@ -86,8 +86,8 @@ export default function ContactPage() {
   return (
     <Layout>
       <SEO
-        title="Contact Loodgieter Nijmegen | Bel 06-46352450 | 24/7 Bereikbaar"
-        description="Neem contact op met Loodgieter Nijmegen Spoed. Bel 06-46352450 voor directe hulp. 24/7 bereikbaar voor spoedklussen in Nijmegen, Arnhem en omgeving. Gratis offerte aanvragen."
+        title="Contact loodgieter Nijmegen | 24/7 spoedhulp"
+        description="Neem contact op met een loodgieter in Nijmegen. Bel 06-46352450 voor spoedhulp of vraag via het formulier een vrijblijvende offerte aan."
         canonical="/contact"
         breadcrumbs={[
           { name: "Home", url: "/" },
@@ -98,7 +98,7 @@ export default function ContactPage() {
       <section className="relative min-h-[50vh] flex items-center">
         <img
           src={heroContactImage}
-          alt="Loodgieter Nijmegen servicewagen - spoed loodgietersbusje onderweg naar klant voor snelle hulp in Nijmegen en omgeving"
+          alt="Loodgietersbus geparkeerd in een woonstraat."
           className="absolute inset-0 w-full h-full object-cover"
           {...{ fetchpriority: "high" } as any}
           decoding="async"
@@ -117,7 +117,7 @@ export default function ContactPage() {
             </nav>
             
             <h1 className="text-4xl sm:text-5xl font-bold tracking-tight mb-6 text-white drop-shadow-lg" data-testid="text-contact-title">
-              Contact Opnemen met Loodgieter Nijmegen
+              Contact met een loodgieter in Nijmegen
             </h1>
             <p className="text-lg text-white/85 leading-relaxed">
               Heeft u een loodgietersprobleem of wilt u een offerte aanvragen? 
@@ -131,7 +131,7 @@ export default function ContactPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-12 max-w-6xl mx-auto">
             <div className="lg:col-span-3">
-              <h2 className="text-2xl font-bold mb-6">Stuur Ons een Bericht</h2>
+              <h2 className="text-2xl font-bold mb-6">Vraag loodgietershulp aan</h2>
               <Card className="p-8">
                 <Form {...form}>
                   <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6" data-testid="form-contact">
@@ -232,7 +232,7 @@ export default function ContactPage() {
             </div>
             
             <div className="lg:col-span-2 space-y-6">
-              <h2 className="text-2xl font-bold mb-6">Direct Contact</h2>
+              <h2 className="text-2xl font-bold mb-6">Direct contact met een loodgieter</h2>
               
               <Card className="p-6" data-testid="card-contact-phone">
                 <div className="flex items-start gap-4">
@@ -240,7 +240,7 @@ export default function ContactPage() {
                     <Phone className="w-5 h-5 text-primary" />
                   </div>
                   <div>
-                    <h3 className="font-semibold mb-1">Bel Ons Direct</h3>
+                    <h3 className="font-semibold mb-1">Bel uw loodgieter direct</h3>
                     <a href="tel:+31646352450" className="text-lg font-bold text-primary hover:underline" data-testid="link-contact-phone">
                       06-46352450
                     </a>
@@ -255,7 +255,7 @@ export default function ContactPage() {
                     <Mail className="w-5 h-5 text-primary" />
                   </div>
                   <div>
-                    <h3 className="font-semibold mb-1">E-mail</h3>
+                    <h3 className="font-semibold mb-1">Stuur uw vraag per e-mail</h3>
                     <a href="mailto:contact@loodgieternijmegen.net" className="text-primary hover:underline" data-testid="link-contact-email">
                       contact@loodgieternijmegen.net
                     </a>
@@ -270,7 +270,7 @@ export default function ContactPage() {
                     <MapPin className="w-5 h-5 text-primary" />
                   </div>
                   <div>
-                    <h3 className="font-semibold mb-1">Werkgebied</h3>
+                    <h3 className="font-semibold mb-1">Werkgebied rond Nijmegen</h3>
                     <p className="text-sm">Regio Arnhem-Nijmegen</p>
                     <p className="text-sm text-muted-foreground mt-1">Gelderland, Nederland</p>
                   </div>
@@ -283,7 +283,7 @@ export default function ContactPage() {
                     <Clock className="w-5 h-5 text-primary" />
                   </div>
                   <div>
-                    <h3 className="font-semibold mb-1">Openingstijden</h3>
+                    <h3 className="font-semibold mb-1">24/7 spoedservice en openingstijden</h3>
                     <div className="text-sm space-y-1">
                       <div className="flex justify-between gap-4">
                         <span>Spoedservice</span>
@@ -309,7 +309,7 @@ export default function ContactPage() {
       <section className="relative py-16 sm:py-20">
         <img
           src={heroMapImage}
-          alt="Werkgebied loodgieter Nijmegen - kaart met servicegebied Arnhem, Nijmegen, Elst, Wijchen, Bemmel, Druten en regio Gelderland"
+          alt="Kaart van het gebied rond Nijmegen en Arnhem, met de Waal ertussen."
           className="absolute inset-0 w-full h-full object-cover"
           loading="lazy"
           decoding="async"
@@ -322,7 +322,7 @@ export default function ContactPage() {
           <div className="max-w-5xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold mb-4 text-white drop-shadow-lg">
-                Werkgebied
+                Werkgebied in Nijmegen, Arnhem en omgeving
               </h2>
               <p className="text-white/80 max-w-2xl mx-auto">
                 Onze loodgieters zijn actief in de gehele regio Arnhem-Nijmegen.
@@ -349,7 +349,7 @@ export default function ContactPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold mb-8 text-center">
-              Wat Kunt u Verwachten?
+              Zo regelt u spoedhulp of een offerte
             </h2>
             
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -361,7 +361,7 @@ export default function ContactPage() {
                 },
                 {
                   step: "2",
-                  title: "Snelle Afspraak",
+                  title: "Plan een afspraak",
                   description: "Wij plannen een afspraak op een moment dat u uitkomt, of komen direct bij spoed."
                 },
                 {
@@ -387,7 +387,7 @@ export default function ContactPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-2xl sm:text-3xl font-bold mb-4">
-              Spoed? Bel Nu Direct!
+              Spoedloodgieter nodig? Bel direct
             </h2>
             <p className="text-muted-foreground mb-8">
               Bij waterlekkages, verstoppingen of andere spoedgevallen zijn wij binnen 30 minuten 

@@ -18,27 +18,27 @@ import heroDienstenImage from "@/assets/images/hero-diensten.webp";
 const SERVICES = [
   {
     icon: Droplet,
-    title: "Lekkage Reparatie",
+    title: "Lekkage reparatie",
     description: "Waterlekkages kunnen leiden tot waterschade en hoge kosten wanneer ze niet direct worden aangepakt. Onze loodgieters identificeren en repareren lekkages snel, zodat verdere schade wordt voorkomen."
   },
   {
     icon: Thermometer,
-    title: "CV-ketel Onderhoud en Reparatie",
+    title: "CV-ketel reparatie",
     description: "Een defecte cv-ketel in koude periodes is een noodgeval. Onze specialisten zorgen voor snelle reparatie of onderhoud, zodat uw verwarming weer optimaal functioneert."
   },
   {
     icon: Wrench,
-    title: "Riool Ontstoppen",
+    title: "Riool ontstoppen",
     description: "Verstoppingen veroorzaken overlast en kunnen serieuze hygiëneproblemen geven. Wij ontstoppen uw riool snel en efficiënt met professionele apparatuur."
   },
   {
     icon: Droplet,
-    title: "Sanitair Installatie en Reparatie",
+    title: "Sanitair reparatie en installatie",
     description: "Of het nu gaat om het installeren van nieuw sanitair of het herstellen van een defect: onze vakbekwame loodgieters staan voor u klaar."
   },
   {
     icon: Wrench,
-    title: "Reparatie van Waterleidingen",
+    title: "Waterleiding reparatie",
     description: "Beschadigde of gesprongen leidingen behandelen wij met spoed om wateroverlast te minimaliseren."
   }
 ];
@@ -98,7 +98,7 @@ export default function HomePage() {
       <section className="relative min-h-[85vh] flex items-center">
         <img
           src={heroImage}
-          alt="Loodgieter Nijmegen spoed - ervaren loodgieter repareert lekkage bij spoedklus in Nijmegen, 24 uur per dag beschikbaar"
+          alt="Loodgieter repareert de afvoer onder een wastafel."
           className="absolute inset-0 w-full h-full object-cover"
           {...{ fetchpriority: "high" } as any}
           decoding="async"
@@ -162,7 +162,7 @@ export default function HomePage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-3xl sm:text-4xl font-bold mb-6" data-testid="text-about-title">
-              Betrouwbare Service in Nijmegen en Omgeving
+              Loodgietersbedrijf in Nijmegen en omgeving
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed" data-testid="text-about-description">
               Ons loodgietersbedrijf is actief in Nijmegen, Wijchen, Arnhem en omliggende plaatsen. Of u nu in het centrum woont of in een omliggende wijk, u kunt ons 24/7 bellen voor hulp bij een loodgietersprobleem.
@@ -174,7 +174,7 @@ export default function HomePage() {
       <section className="relative py-20 sm:py-28" id="diensten">
         <img
           src={heroDienstenImage}
-          alt="Overzicht loodgietersdiensten Nijmegen - ontstopping, lekkage reparatie en CV ketel reparatie in regio Arnhem-Nijmegen"
+              alt="Loodgieter monteert waterleidingen en afvoer onder een wastafel."
           className="absolute inset-0 w-full h-full object-cover"
           loading="lazy"
           decoding="async"
@@ -227,7 +227,7 @@ export default function HomePage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-3xl sm:text-4xl font-bold mb-6">
-              Wat Kost een Spoed Loodgieter in Nijmegen?
+              Wat kost een spoedloodgieter in Nijmegen?
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
               De kosten voor een spoedloodgieter in Nijmegen kunnen variëren afhankelijk van de aard van het probleem en het tijdstip van de oproep. Spoeddiensten buiten reguliere werktijden of in het weekend kunnen een toeslag bevatten. Neem contact met ons op voor een indicatie van onze tarieven en een heldere prijsopgave.
@@ -247,7 +247,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
             <div>
               <h2 className="text-3xl sm:text-4xl font-bold mb-6">
-                Waarom Kiezen voor Onze Spoed Loodgieter?
+                Waarom kiezen voor onze spoedloodgieter?
               </h2>
               <p className="text-muted-foreground mb-8 leading-relaxed">
                 Heeft u met spoed een loodgieter in Nijmegen nodig? Wij helpen u dag en nacht met deskundig advies en snelle service.
@@ -282,7 +282,7 @@ export default function HomePage() {
           <div className="max-w-3xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-                Veelgestelde Vragen over Spoedloodgieters in Nijmegen
+                Veelgestelde vragen over spoedloodgieters in Nijmegen
               </h2>
               <p className="text-lg text-muted-foreground">
                 Praktische informatie over spoedklussen, werkgebied, bereikbaarheid en kosten.
@@ -309,7 +309,7 @@ export default function HomePage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-2xl sm:text-3xl font-bold mb-4">
-              Direct een Spoed Loodgieter in Nijmegen Nodig?
+              Direct een spoedloodgieter in Nijmegen nodig?
             </h2>
             <p className="text-muted-foreground mb-8">
               Heeft u direct een spoedloodgieter nodig in Nijmegen? Bel ons. Wij adviseren u snel en bespreken met u welke hulp nodig is.
