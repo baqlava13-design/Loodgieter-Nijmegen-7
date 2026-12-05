@@ -52,20 +52,20 @@ const TRUST_POINTS = [
 
 const FAQ_ITEMS = [
   {
-    question: "Wat kost een loodgieter met spoed?",
-    answer: "De kosten hangen af van de aard van het probleem en het moment van hulp. Spoedtarieven na kantooruren en in het weekend kunnen hoger zijn. Vraag altijd een prijsopgave aan voordat het werk start."
+    question: "Welke spoedklussen lossen jullie op in Nijmegen?",
+    answer: "We helpen onder meer bij lekkages, cv-ketelstoringen, verstopte rioleringen, sanitairproblemen en beschadigde of gesprongen waterleidingen."
   },
   {
-    question: "Hoe kan ik een loodgieter met spoed bereiken in Nijmegen?",
-    answer: "U kunt ons 24/7 telefonisch bereiken via 06-46352450. Wij zorgen voor een snelle afspraak en spoedhulp."
+    question: "In welke plaatsen is jullie spoedloodgieter actief?",
+    answer: "We werken in Nijmegen, Arnhem en de regio daaromheen, waaronder Elst, Bemmel, Wijchen, Druten, Beuningen, Malden, Groesbeek en Lent."
   },
   {
-    question: "Waar kan ik een loodgieter in Nijmegen vinden?",
-    answer: "Onze loodgietersdienst is gevestigd in Nijmegen en actief in alle omliggende wijken en gemeenten. Wij staan klaar voor snelle lokale service."
+    question: "Wanneer zijn jullie bereikbaar voor spoed?",
+    answer: "U kunt ons 24 uur per dag, 7 dagen per week telefonisch bereiken, ook ’s nachts, in het weekend en op feestdagen, via 06-46352450."
   },
   {
-    question: "Hoeveel kost een loodgieter in het weekend?",
-    answer: "Weekendwerk valt vaak onder spoedtarieven met een toeslag. Dit is afhankelijk van de klus en de duur. Voor een exacte prijs kunt u contact opnemen."
+    question: "Hoe worden de kosten voor spoedhulp bepaald?",
+    answer: "De kosten hangen af van de aard van de klus en het tijdstip. Voor hulp buiten reguliere werktijden en in het weekend kan een toeslag gelden. Neem vooraf contact op voor een prijsindicatie en vraag om een prijsopgave voordat het werk begint."
   }
 ];
 
@@ -282,10 +282,10 @@ export default function HomePage() {
           <div className="max-w-3xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-                Veelgestelde Vragen over Spoed Loodgieters
+                Veelgestelde Vragen over Spoedloodgieters in Nijmegen
               </h2>
               <p className="text-lg text-muted-foreground">
-                Antwoorden op vragen over spoedhulp en loodgieterskosten in Nijmegen.
+                Praktische informatie over spoedklussen, werkgebied, bereikbaarheid en kosten.
               </p>
             </div>
             <div className="space-y-4">
